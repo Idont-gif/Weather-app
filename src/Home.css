@@ -1,0 +1,87 @@
+.weather-page {
+  width: 100%;
+  max-width: 48rem;
+  margin: clamp(1.5rem, 6vw, 4rem) auto;
+  padding: clamp(1.25rem, 5vw, 3rem);
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  box-shadow: var(--shadow);
+}
+
+.weather-page h1 {
+  margin-top: 0;
+  font-size: clamp(2rem, 7vw, 3.5rem);
+}
+
+.weather-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  text-align: left;
+}
+
+.weather-field {
+  min-width: 0;
+}
+
+.weather-field label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+}
+
+.weather-field select {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  color: var(--text-h);
+  background: var(--bg);
+  font: inherit;
+}
+
+.weather-results {
+  margin-top: 2rem;
+}
+
+.weather-results > h2 {
+  margin-bottom: 1rem;
+}
+
+.weather-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: 1rem;
+  text-align: left;
+}
+
+.weather-metric {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: var(--social-bg);
+}
+
+.weather-metric h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.weather-metric p {
+  overflow-wrap: anywhere;
+}
+
+.weather-error {
+  color: #b42318;
+}
+
+@media (max-width: 480px) {
+  .weather-controls {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
